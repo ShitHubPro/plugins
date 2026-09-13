@@ -1,0 +1,20 @@
+{
+  "name": "shithub-marketplace",
+  "interface": {
+    "displayName": "Shithub Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "shithub",
+      "source": {
+        "source": "local",
+        "path": "./plugins/shithub"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

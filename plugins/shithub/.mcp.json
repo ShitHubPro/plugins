@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "shithub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "--prefer-online",
+        "--offline=false",
+        "--registry=https://registry.npmjs.org/",
+        "@shithubpro/mcp-server@latest"
+      ],
+      "startup_timeout_sec": 120
+    }
+  }
+}
