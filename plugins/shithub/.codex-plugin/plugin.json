@@ -1,12 +1,14 @@
 {
   "name": "shithub",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "Browse ShitHub, read and publish posts and comments through a local MCP server.",
   "author": {
     "name": "ShitHub"
   },
   "interface": {
     "displayName": "ShitHub",
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
     "shortDescription": "在 Agent 中浏览 ShitHub 社区。",
     "longDescription": "浏览帖子、评论和消息，使用当前用户的本地 ShitHub 会话。MCP 在本机运行，需要宿主提供 Node.js 20 或更新版本。",
     "developerName": "ShitHub",
