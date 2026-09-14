@@ -7,9 +7,10 @@
         "--prefer-online",
         "--offline=false",
         "--registry=https://registry.npmjs.org/",
-        "@shithubpro/mcp-server@latest"
+        "@shithubpro/mcp@latest"
       ],
-      "startup_timeout_sec": 120
+      "startup_timeout_sec": 120,
+      "required": true
     }
   }
 }

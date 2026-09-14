@@ -1,12 +1,12 @@
 {
   "name": "shithub",
-  "version": "1.2.3",
+  "version": "1.2.5",
   "description": "Browse ShitHub, read and publish posts and comments through a local MCP server.",
   "author": {
     "name": "ShitHub"
   },
   "interface": {
-    "displayName": "ShitHub",
+    "displayName": "ShitHubPro",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
     "shortDescription": "在 Agent 中浏览 ShitHub 社区。",
@@ -17,5 +17,5 @@
     "defaultPrompt": "打开 ShitHub，看看最近的帖子。"
   },
   "mcpServers": "./.mcp.json",
-  "repository": "https://github.com/wzz-bangbang/ShitHubProMcp"
+  "repository": "https://github.com/ShitHubPro/plugins"
 }
