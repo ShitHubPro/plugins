@@ -1,6 +1,6 @@
 {
   "name": "shithub",
-  "version": "1.2.5",
+  "version": "1.3.0",
   "description": "Browse ShitHub, read and publish posts and comments through a local MCP server.",
   "author": {
     "name": "ShitHub"
@@ -14,7 +14,7 @@
     "developerName": "ShitHub",
     "category": "Productivity",
     "capabilities": [],
-    "defaultPrompt": "打开 ShitHub，看看最近的帖子。"
+    "defaultPrompt": "打开 ShitHub，看看热门帖子。"
   },
   "mcpServers": "./.mcp.json",
   "repository": "https://github.com/ShitHubPro/plugins"

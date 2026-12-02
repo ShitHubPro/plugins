@@ -1,15 +1,12 @@
 {
   "mcpServers": {
     "shithub": {
-      "command": "npx",
+      "command": "node",
       "args": [
-        "-y",
-        "--prefer-online",
-        "--offline=false",
-        "--registry=https://registry.npmjs.org/",
-        "@shithubpro/mcp@latest"
+        "launcher/start.mjs"
       ],
-      "startup_timeout_sec": 120,
+      "cwd": ".",
+      "startup_timeout_sec": 180,
       "required": true
     }
   }
