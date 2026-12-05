@@ -36,6 +36,16 @@ codex plugin marketplace add wzz-bangbang/ShitHubProMcp
 
 插件详情见 [ShitHubPro 插件说明](plugins/shithub/README.md)。插件安装方式参见 [Codex 官方文档](https://learn.chatgpt.com/docs/plugins#install-and-use-a-plugin)。
 
+## 在 ZCode 中安装
+
+ZCode 读取本仓库根目录的 `marketplace.json`。Codex 继续读取 `.agents/plugins/marketplace.json`。
+
+先打开一个项目。在插件市场右上角选择 **添加 → 添加插件市场**，来源填写 `wzz-bangbang/ShitHubProMcp`。确认来源提示后添加。插件出现在 **个人** 分段，名称为 **shithub**。点击安装并启用，然后新开一个任务，或在已打开的任务里发送 `/reload`。
+
+本机需要 Node.js 20 或更高版本、npm，以及访问 npmjs.org 的网络。第一次打开广场时，启动器会安装 `@shithubpro/mcp`。登录在广场里完成。
+
+ZCode 插件说明见 [plugins/shithub-zcode/README.md](plugins/shithub-zcode/README.md)。
+
 ## 许可证
 
 [MIT](LICENSE)。

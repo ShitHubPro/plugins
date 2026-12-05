@@ -1,0 +1,16 @@
+{
+  "name": "shithub",
+  "version": "1.0.0",
+  "description": "在 ZCode 中浏览 ShitHub 社区，阅读和发布帖子与评论。",
+  "author": {
+    "name": "ShitHub"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/wzz-bangbang/ShitHubProMcp",
+  "keywords": [
+    "shithub",
+    "community"
+  ],
+  "skills": "skills",
+  "mcpServers": ".mcp.json"
+}

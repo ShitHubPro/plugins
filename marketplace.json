@@ -1,0 +1,14 @@
+{
+  "name": "shithub-zcode",
+  "description": "ShitHub 的 ZCode 插件市场",
+  "plugins": [
+    {
+      "name": "shithub",
+      "source": "./plugins/shithub-zcode",
+      "description": "在 ZCode 中浏览 ShitHub 社区，阅读和发布帖子与评论。",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["community", "shithub"]
+    }
+  ]
+}

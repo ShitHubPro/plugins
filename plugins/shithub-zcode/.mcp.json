@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "shithub": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${ZCODE_PLUGIN_ROOT}/launcher/start.mjs"
+      ],
+      "cwd": "${ZCODE_PLUGIN_ROOT}",
+      "timeoutMs": 180000
+    }
+  }
+}
